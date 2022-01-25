@@ -24,14 +24,14 @@ This is important for proper functionning with an mqtt server: it listens to rec
 
 
 
-</br></br>
+<br/></br>
 
 
 ### **The setup function (319-365)**
 Here the pre-setupfunctions are called and configured, other features (such as the pins) are also configured and started. 
 
 
-</br></br>
+<br/></br>
 
 
 ### **The post-setup function**
@@ -64,7 +64,7 @@ This function decodes incomming shots into binary strings and decides if shots a
 This function manages the changing of guntype (this only works in “legacy” modes: not connected to an mqtt server) and everything that comes with it.
 
 
-</br></br>
+<br/></br>
 
 
 ### **The “main function” (void loop)(855-1052)**
